@@ -1,4 +1,4 @@
-/* Quiz @eufelipe.de — mobile-first, editorial, sem cara de guru */
+/* Quiz @eufelipe.de: mobile-first, editorial, sem cara de guru */
 
 :root {
   --bg: #12110f;
@@ -295,16 +295,6 @@ input:focus-visible {
   background: var(--gold-dim);
 }
 
-.choice .mark {
-  flex: 0 0 22px;
-  width: 22px;
-  height: 22px;
-  margin-top: 2px;
-  border: 1px solid var(--gold-2);
-  border-radius: 50%;
-  position: relative;
-}
-
 .choice .label {
   flex: 1;
   font-weight: 500;
@@ -464,3 +454,68 @@ input::placeholder {
     padding: 16px 18px;
   }
 }
+
+/* Illustrations and option icons */
+.illu {
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+.illu svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.illu-hero {
+  margin: 0 auto 12px;
+  width: 100%;
+}
+
+.illu-hero svg {
+  max-width: 300px;
+}
+
+.illu-spot {
+  margin: 0 auto 16px;
+}
+
+.illu-spot svg {
+  max-width: 196px;
+}
+
+.illu-result {
+  margin: 2px auto 18px;
+}
+
+.illu-result svg {
+  max-width: 244px;
+}
+
+.choice {
+  align-items: center;
+}
+
+.choice .icon {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--gold-dim);
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+
+.choice .icon svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.screen.is-hero {
+  padding-bottom: 4vh;
+}
+

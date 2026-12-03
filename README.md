@@ -17,8 +17,8 @@ python3 -m http.server 4173
 
 No topo de `assets/js/quiz.js`. Os botões do resultado abrem o link na mesma aba.
 
-- `LP_URL_VAGAS` — https://pay.kiwify.com.br/fMEkQhA (Prompt de Vagas, R$ 27)
-- `LP_URL_VETOR` — https://pay.kiwify.com.br/XnMLLsG (Vetor de Retorno, R$ 47)
+- `LP_URL_VAGAS`: https://pay.kiwify.com.br/fMEkQhA (Prompt de Vagas, R$ 27)
+- `LP_URL_VETOR`: https://pay.kiwify.com.br/XnMLLsG (Vetor de Retorno, R$ 47)
 
 CTAs: “Quero o Prompt de Vagas” e “Quero o Vetor de Retorno”.
 
